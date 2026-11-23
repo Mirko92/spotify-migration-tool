@@ -30,6 +30,68 @@
 
     <!-- Favicon SVG dinamico Spotify Green -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231DB954'/><path fill='white' d='M25 40c15-3 35-3 50 3M28 53c12-2 29-2 44 2M32 66c10-2 24-2 36 2' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+
+    <!-- JSON-LD Structured Data for Google SEO Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://spotifymigrationtool-d722b.web.app/#app",
+          "name": "Spotify Migration Tool",
+          "url": "https://spotifymigrationtool-d722b.web.app/",
+          "description": "Strumento gratuito e sicuro per trasferire playlist, brani preferiti e artisti seguiti tra account Spotify diversi senza limiti di tracce.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://spotifymigrationtool-d722b.web.app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Come trasferire playlist e brani tra due account Spotify?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Con Spotify Migration Tool colleghi l'account Spotify sorgente e quello di destinazione, selezioni le playlist, i brani preferiti e gli artisti da migrare e avvii la copia automatica direttamente nel tuo browser."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I dati sull'account di origine vengono cancellati o modificati?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Assolutamente no. Il processo esegue una duplicazione di sola lettura dall'account sorgente, ricreando playlist e preferiti sull'account di destinazione. L'account di origine rimane intatto al 100%."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "C'è un limite al numero di canzoni o playlist trasferibili?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nessun limite. A differenza di altri servizi commerciali che impongono un limite di 500 tracce a pagamento, Spotify Migration Tool è completamente gratuito e senza limitazioni di brani."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "È sicuro per le mie credenziali Spotify?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì, l'autenticazione avviene tramite lo standard ufficiale Spotify OAuth 2.0 PKCE direttamente nel browser. Nessuna password o token viene mai memorizzato o inviato a server terzi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
